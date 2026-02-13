@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050607" />
+
+  <title>Servizi CIANIGROUP — Chatbot, CRM, Marketing, SEO, Ads, Social, Video</title>
+  <meta name="description" content="Scopri tutti i servizi CIANIGROUP: siti web, e-commerce, chatbot, CRM/software, email marketing, social, video, ads, automazioni AI, SEO e applicazioni. Prenota una consulenza gratuita." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Logo CIANIGROUP" class="brand__logo" />
+        <span class="brand__name">CIANIGROUP</span>
+      </a>
+
+      <button class="nav__burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navPanel">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" aria-label="Menu servizi">
+        <a href="index.html#servizi">Home</a>
+        <a href="#tutti">Tutti i servizi</a>
+        <a href="#pacchetti">Percorsi</a>
+        <a href="#cta">Prenota</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="#" data-calendly>Prenota consulenza</a>
+      </div>
+    </div>
+
+    <div id="navPanel" class="navpanel" hidden>
+      <div class="navpanel__inner">
+        <a href="index.html" class="navpanel__link">Home</a>
+        <a href="#tutti" class="navpanel__link">Tutti i servizi</a>
+        <a href="#pacchetti" class="navpanel__link">Percorsi</a>
+        <a href="#cta" class="navpanel__link">Prenota</a>
+        <div class="navpanel__divider"></div>
+        <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota consulenza gratuita</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Servizi</span></div>
+          <h1 class="h1">Tutte le soluzioni CIANIGROUP</h1>
+          <p class="lead">
+            Un solo partner per costruire presenza, processi e performance.
+            Ogni servizio può essere venduto singolarmente oppure integrato in una roadmap completa.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#" data-calendly>Prenota consulenza gratuita</a>
+            <a class="btn btn--ghost" href="#tutti">Vai ai servizi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tutti" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Elenco completo + cosa include</h2>
+          <p class="muted">Ogni blocco ha CTA: prenota una call e ti prepariamo roadmap e preventivo.</p>
+        </div>
+
+        <div class="services-list">
+          <!-- SITI WEB -->
+          <article id="siti-web" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Siti Web</h3>
+              <span class="badge">Presenza & Conversione</span>
+            </div>
+            <p class="muted">Siti vetrina autorevoli, rapidi e chiari: pensati per aumentare fiducia e richieste.</p>
+            <ul class="list">
+              <li>Struttura e gerarchie + copy orientato obiettivo</li>
+              <li>CTA strategiche (form, Calendly) e micro-interazioni</li>
+              <li>Performance e SEO tecnica base</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call per sito</a>
+            </div>
+          </article>
+
+          <!-- ECOMMERCE -->
+          <article id="ecommerce" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">E-commerce</h3>
+              <span class="badge">Vendita & Retention</span>
+            </div>
+            <p class="muted">Store puliti, checkout fluido e pagine prodotto efficaci per aumentare conversione.</p>
+            <ul class="list">
+              <li>Setup e struttura catalogo</li>
+              <li>Pagine prodotto, fiducia e riduzione frizioni</li>
+              <li>Automazioni base (email, recupero carrelli)</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call e-commerce</a>
+            </div>
+          </article>
+
+          <!-- CHATBOT -->
+          <article id="chatbot" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Chatbot</h3>
+              <span class="badge">Supporto & Lead</span>
+            </div>
+            <p class="muted">Qualifica richieste, risponde veloce e migliora l’esperienza cliente.</p>
+            <ul class="list">
+              <li>FAQ + qualificazione contatti</li>
+              <li>Routing verso commerciale/supporto</li>
+              <li>Integrazione con form/CRM (se previsto)</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call chatbot</a>
+            </div>
+          </article>
+
+          <!-- CRM -->
+          <article id="crm-software" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">CRM & Software</h3>
+              <span class="badge">Controllo & Pipeline</span>
+            </div>
+            <p class="muted">Mettiamo ordine: contatti, preventivi, follow-up, processi e attività.</p>
+            <ul class="list">
+              <li>Pipeline commerciale + regole e task</li>
+              <li>Template preventivi e flussi di lavoro</li>
+              <li>Integrazioni con form, email e automazioni</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call CRM</a>
+            </div>
+          </article>
+
+          <!-- EMAIL -->
+          <article id="email-marketing" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Email Marketing</h3>
+              <span class="badge">Nurture & Conversione</span>
+            </div>
+            <p class="muted">Sequenze e newsletter per trasformare interesse in clienti e clienti in riacquisti.</p>
+            <ul class="list">
+              <li>Segmentazioni + automazioni</li>
+              <li>Follow-up, nurture, recuperi</li>
+              <li>Report e miglioramento nel tempo</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call email</a>
+            </div>
+          </article>
+
+          <!-- SOCIAL -->
+          <article id="social" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Gestione Social</h3>
+              <span class="badge">Brand & Coerenza</span>
+            </div>
+            <p class="muted">Contenuti e posizionamento: una presenza che migliora percezione e fiducia.</p>
+            <ul class="list">
+              <li>Piano editoriale + format</li>
+              <li>Linee visive e tono autorevole</li>
+              <li>Ottimizzazione profili e CTA</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call social</a>
+            </div>
+          </article>
+
+          <!-- VIDEO -->
+          <article id="video" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Produzione Video</h3>
+              <span class="badge">Attenzione & Fiducia</span>
+            </div>
+            <p class="muted">Video per ads, social e pagine: più attenzione, più conversione.</p>
+            <ul class="list">
+              <li>Script e struttura messaggio</li>
+              <li>Montaggio e versioni per piattaforme</li>
+              <li>Creatività orientata performance</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call video</a>
+            </div>
+          </article>
+
+          <!-- ADS -->
+          <article id="ads" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Ads (Performance)</h3>
+              <span class="badge">Lead & Vendite</span>
+            </div>
+            <p class="muted">Campagne misurabili: test, tracciamento e ottimizzazione continua.</p>
+            <ul class="list">
+              <li>Setup tracking e eventi</li>
+              <li>Creatività, audience, funnel</li>
+              <li>Report e ottimizzazione</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call ads</a>
+            </div>
+          </article>
+
+          <!-- AUTOMAZIONI AI -->
+          <article id="automazioni-ai" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Automazioni AI</h3>
+              <span class="badge">Efficienza & Qualità</span>
+            </div>
+            <p class="muted">Workflow per ridurre tempi e aumentare controllo e customer experience.</p>
+            <ul class="list">
+              <li>Automazioni su lead e follow-up</li>
+              <li>Notifiche, task, sincronizzazioni</li>
+              <li>Riduzione errori e standardizzazione</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call automazioni</a>
+            </div>
+          </article>
+
+          <!-- SEO -->
+          <article id="seo" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">SEO</h3>
+              <span class="badge">Crescita Organica</span>
+            </div>
+            <p class="muted">Struttura tecnica e contenuti per aumentare visibilità e autorevolezza.</p>
+            <ul class="list">
+              <li>SEO tecnica (base) e struttura</li>
+              <li>Contenuti e pagine strategiche</li>
+              <li>Ottimizzazione continua (se previsto)</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call SEO</a>
+            </div>
+          </article>
+
+          <!-- APPLICAZIONI -->
+          <article id="applicazioni" class="card reveal service-detail">
+            <div class="service-detail__head">
+              <h3 class="h3">Applicazioni</h3>
+              <span class="badge">Custom</span>
+            </div>
+            <p class="muted">Tool interni e soluzioni dedicate quando serve una funzionalità su misura.</p>
+            <ul class="list">
+              <li>Analisi e progettazione</li>
+              <li>Integrazioni e automazioni</li>
+              <li>Test e messa in produzione</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary" href="#" data-calendly>Prenota call app</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pacchetti" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Percorsi consigliati</h2>
+          <p class="muted">Se sei all’inizio: partiamo “low ticket” ma con standard alto.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <h3 class="h3">Start (Ingresso)</h3>
+            <p class="muted">Immagine + credibilità + prime richieste.</p>
+            <ul class="list">
+              <li>Sito/landing</li>
+              <li>CTA + Calendly</li>
+              <li>Setup tracking base</li>
+            </ul>
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Voglio partire</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">Growth</h3>
+            <p class="muted">Più controllo e conversione nel tempo.</p>
+            <ul class="list">
+              <li>Email marketing</li>
+              <li>CRM & follow-up</li>
+              <li>SEO / contenuti</li>
+            </ul>
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota call growth</a>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">Scale</h3>
+            <p class="muted">Performance e automazioni.</p>
+            <ul class="list">
+              <li>Ads + creatività</li>
+              <li>Automazioni AI</li>
+              <li>Ottimizzazione continua</li>
+            </ul>
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota call scale</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section">
+      <div class="container">
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Hai bisogno di capire cosa fare prima?</h3>
+            <p class="muted">Call gratuita → roadmap → preventivo → contratto.</p>
+          </div>
+          <a class="btn btn--primary" href="#" data-calendly>Prenota ora</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand">
+            <img src="assets/logo.png" alt="Logo CIANIGROUP" class="brand__logo" />
+            <span class="brand__name">CIANIGROUP</span>
+          </div>
+          <p class="tiny muted">Servizi completi • Italia • Luxury-tech</p>
+        </div>
+
+        <div class="footer__links">
+          <a href="index.html#contatti">Contatti</a>
+          <a href="index.html#dove">Dove siamo</a>
+          <a href="index.html">Home</a>
+        </div>
+
+        <div class="footer__cta">
+          <a class="btn btn--ghost" href="#" data-calendly>Prenota consulenza</a>
+          <p class="tiny muted">Email: <span class="mono">info@cianigroup.it</span> (placeholder)</p>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="tiny muted">© <span id="year"></span> CIANIGROUP. Tutti i diritti riservati.</span>
+      </div>
+    </footer>
+  </main>
+
+  <button class="fab" type="button" aria-label="Torna su" data-backtop hidden>↑</button>
+</body>
+</html>
